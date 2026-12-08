@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navidad Secreta 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">UNA NAVIDAD PARA COMPARTIR</p>
+    <h1>Navidad <span>Secreta</span></h1>
+    <p>Ocho corazones, ocho regalos y una sorpresa.</p>
+    <div class="ornaments">✦ 🎄 ✦ 🎁 ✦</div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">AMIGO SECRETO 2026</p>
+      <h2>La magia está en regalar</h2>
+      <p>Regístrate, comparte tus deseos y descubre tu sorpresa navideña.</p>
+    </section>
+
+    <section class="panel">
+      <h2>🎁 Registro familiar</h2>
+      <p>Escribe tu nombre y agrega entre 1 y 4 regalos que te gustaría recibir.</p>
+
+      <form id="registrationForm">
+        <label for="name">Tu nombre</label>
+        <input id="name" type="text" maxlength="60" required
+          placeholder="¿Cómo te llamas?">
+
+        <div id="giftFields">
+          <div class="gift">
+            <label>Regalo 1</label>
+            <input type="text" placeholder="Nombre del regalo" required>
+            <textarea placeholder="Descripción, talla, color..."></textarea>
+            <input type="url" placeholder="Enlace de una foto (opcional)">
+            <label>O subir una foto</label>
+            <input type="file" accept="image/*">
+          </div>
+        </div>
+
+        <button type="button" id="addGift" class="secondary">
+          + Agregar otro regalo
+        </button>
+
+        <button type="submit" class="primary">
+          Guardar mi registro
+        </button>
+      </form>
+      <p id="message" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h2>🤫 Mi sorpresa</h2>
+      <p>Cuando termine el sorteo, ingresa tu código privado para descubrir a quién debes regalar.</p>
+      <label for="privateCode">Código secreto</label>
+      <input id="privateCode" type="password" placeholder="Tu código privado">
+      <button id="reveal" class="primary" type="button">
+        Descubrir mi amigo secreto
+      </button>
+      <div id="result" aria-live="polite"></div>
+    </section>
+
+    <footer>
+      <p>Hecho con amor y espíritu navideño ✨</p>
+      <p>Navidad Secreta · 2026</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
